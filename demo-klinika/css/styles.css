@@ -1,4 +1,5 @@
-/* Демо-клиника — образец для ниши ветклиник.
+/* Нейтральный образец сайта для ниши ветклиник.
+   В слотах названия и города — подстановки [ваше название] и [ваш город].
    Цвета и шрифты собраны в :root. Тексты — в index.html. */
 
 @font-face {
@@ -356,8 +357,14 @@ button {
   font-weight: 700;
   font-size: 1.05rem;
   letter-spacing: -0.03em;
-  line-height: 1.1;
+  line-height: 1.15;
   white-space: nowrap;
+}
+
+@media (max-width: 380px) {
+  .brand-name {
+    white-space: normal;
+  }
 }
 
 .brand-sub {
