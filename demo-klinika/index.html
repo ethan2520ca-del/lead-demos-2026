@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Демо-клиника — образец сайта для ниши ветклиник</title>
+  <meta name="description" content="Демонстрационный одностраничный образец сайта ветеринарной клиники. Не является сайтом реальной клиники.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#F3EBDF">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+
+  <div class="demo-banner" role="note">
+    <span class="demo-pill demo-pill--solid">Демо</span>
+    <p>Образец сайта для ниши ветклиник. Это не сайт настоящей клиники.</p>
+  </div>
+
+  <header class="site-header">
+    <div class="site-header__inner wrap">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <rect width="40" height="40" rx="13" fill="#A34732"/>
+            <g fill="#FFF8F3">
+              <circle cx="10" cy="16.2" r="2.3"/>
+              <circle cx="16.2" cy="11" r="2.45"/>
+              <circle cx="23.8" cy="11" r="2.45"/>
+              <circle cx="30" cy="16.2" r="2.3"/>
+              <ellipse cx="20" cy="25" rx="7.2" ry="5.3"/>
+            </g>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Демо-клиника</span>
+          <span class="brand-sub">Образец сайта для ниши ветклиник</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="Разделы страницы">
+        <a href="#services">Услуги</a>
+        <a href="#about">О клинике</a>
+        <a href="#doctors">Врачи</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#booking">Запись</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="button button--small" href="#booking">
+          <span class="cta-short">На приём</span>
+          <span class="cta-full">Записаться на приём</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="menu-toggle__bars" aria-hidden="true"></span>
+          <span class="visually-hidden" data-menu-label>Открыть меню</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span>01</span> Демо-образец</p>
+          <h1 id="hero-title">Тихая забота для&nbsp;тех, кто ждёт дома</h1>
+          <p class="hero-lead">Демо-клиника — вымышленный образец. Страница показывает, как ветклиника может говорить с&nbsp;хозяином питомца: тепло, просто и&nbsp;без громких обещаний.</p>
+          <div class="cta-row">
+            <a class="button" href="#booking">Записаться на приём</a>
+            <a class="button button--ghost" href="#services">Смотреть услуги</a>
+          </div>
+          <p class="trust-line">
+            <span class="demo-pill">Пример</span>
+            <span>Звёзд и&nbsp;рейтингов нет: так мы не выдаём примеры за настоящие отзывы.</span>
+          </p>
+        </div>
+
+        <div class="hero-visual">
+          <p class="hero-caption">Рисунок для образца, не фотография</p>
+          <!-- Оригинальная иллюстрация. Цвета — переменные --illu-* в css/styles.css -->
+          <svg class="hero-scene" viewBox="0 0 600 700" role="img" aria-label="Декоративный рисунок: собака и кошка в тёплой комнате. Иллюстрация образца, не фотография клиники.">
+            <path d="M48 660 V230 C48 78 552 78 552 230 V660 Z" fill="var(--illu-arch)"/>
+            <path d="M92 660 V258 C92 140 508 140 508 258 V660 Z" fill="var(--illu-wall)"/>
+            <circle cx="430" cy="214" r="54" fill="var(--clay)"/>
+            <circle cx="430" cy="214" r="34" fill="var(--bg-elevated)"/>
+            <path d="M430 184 V244 M400 214 H460" stroke="var(--illu-arch)" stroke-width="4" stroke-linecap="round"/>
+            <ellipse cx="300" cy="628" rx="210" ry="22" fill="var(--illu-floor)"/>
+            <ellipse cx="250" cy="642" rx="150" ry="14" fill="var(--clay)" opacity="0.85"/>
+
+            <g>
+              <path d="M86 548 L112 628 H58 L84 548 Z" fill="var(--terracotta)"/>
+              <rect x="54" y="536" width="68" height="16" rx="5" fill="var(--terracotta-deep)"/>
+              <ellipse cx="78" cy="512" rx="16" ry="30" fill="var(--illu-leaf)" transform="rotate(-28 78 512)"/>
+              <ellipse cx="104" cy="500" rx="14" ry="28" fill="var(--illu-leaf-2)" transform="rotate(16 104 500)"/>
+              <ellipse cx="92" cy="486" rx="12" ry="24" fill="var(--illu-leaf)" transform="rotate(-6 92 486)"/>
+            </g>
+
+            <g>
+              <path d="M150 500 C96 486 84 430 118 408" stroke="var(--illu-dog)" stroke-width="18" fill="none" stroke-linecap="round"/>
+              <ellipse cx="236" cy="548" rx="92" ry="64" fill="var(--illu-dog)"/>
+              <ellipse cx="228" cy="558" rx="48" ry="42" fill="var(--illu-dog-light)"/>
+              <ellipse cx="190" cy="612" rx="24" ry="15" fill="var(--illu-dog-light)"/>
+              <ellipse cx="262" cy="612" rx="24" ry="15" fill="var(--illu-dog-light)"/>
+              <path d="M168 392 C132 386 118 458 156 496 C176 462 184 420 178 396 Z" fill="var(--illu-dog-deep)"/>
+              <path d="M292 392 C328 386 342 458 304 496 C284 462 276 420 282 396 Z" fill="var(--illu-dog-deep)"/>
+              <circle cx="230" cy="430" r="64" fill="var(--illu-dog)"/>
+              <ellipse cx="230" cy="462" rx="32" ry="23" fill="var(--illu-dog-light)"/>
+              <ellipse cx="230" cy="452" rx="9" ry="7" fill="var(--night)"/>
+              <path d="M230 462 Q230 476 214 470 M230 462 Q230 476 246 470" stroke="var(--night)" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+              <ellipse cx="206" cy="418" rx="7" ry="8.5" fill="var(--night)"/>
+              <ellipse cx="254" cy="418" rx="7" ry="8.5" fill="var(--night)"/>
+              <circle cx="208" cy="416" r="2.2" fill="var(--bg-elevated)"/>
+              <circle cx="256" cy="416" r="2.2" fill="var(--bg-elevated)"/>
+              <path d="M184 478 Q230 512 278 478" stroke="var(--sage-deep)" stroke-width="9" fill="none" stroke-linecap="round"/>
+              <circle cx="230" cy="504" r="7" fill="var(--terracotta)"/>
+            </g>
+
+            <g>
+              <ellipse cx="456" cy="600" rx="78" ry="18" fill="var(--terracotta)"/>
+              <ellipse cx="456" cy="592" rx="68" ry="13" fill="var(--clay)"/>
+              <path d="M500 548 C548 534 556 492 524 478" stroke="var(--illu-cat)" stroke-width="14" fill="none" stroke-linecap="round"/>
+              <ellipse cx="452" cy="552" rx="72" ry="40" fill="var(--illu-cat)"/>
+              <ellipse cx="430" cy="566" rx="36" ry="22" fill="var(--illu-cat-light)"/>
+              <path d="M378 500 L366 458 L410 488 Z" fill="var(--illu-cat-deep)"/>
+              <path d="M446 500 L460 456 L414 486 Z" fill="var(--illu-cat-deep)"/>
+              <circle cx="412" cy="512" r="38" fill="var(--illu-cat)"/>
+              <ellipse cx="404" cy="528" rx="16" ry="11" fill="var(--illu-cat-light)"/>
+              <ellipse cx="404" cy="526" rx="4" ry="3" fill="var(--terracotta-deep)"/>
+              <path d="M392 508 Q402 500 412 508" stroke="var(--night)" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+              <path d="M416 508 Q426 500 436 508" stroke="var(--night)" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+            </g>
+
+            <g>
+              <ellipse cx="330" cy="636" rx="26" ry="9" fill="var(--sage-deep)"/>
+              <ellipse cx="330" cy="630" rx="20" ry="7" fill="var(--bg-elevated)"/>
+            </g>
+          </svg>
+          <aside class="visit-card">
+            <span class="demo-pill">Пример карточки</span>
+            <p class="visit-card__title">Кабинет №&nbsp;0</p>
+            <p>Демо-слот. Это не запись и не номер помещения.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow"><span>02</span> Услуги</p>
+            <h2 id="services-title">Услуги без прайса и&nbsp;обещаний</h2>
+          </div>
+          <p class="lede"><span class="demo-pill">Пример</span> Стоимость в&nbsp;₽ намеренно не указана: это не прайс и не список назначений. Карточки собраны для образца.</p>
+        </header>
+
+        <div class="bento">
+          <article class="bento-card bento-card--therapy" id="therapy">
+            <p class="bento-card__index">01</p>
+            <h3>Терапевтический приём</h3>
+            <p>Разговор о самочувствии, осмотр и спокойное объяснение, что будет дальше. В образце это текст карточки, а не рекомендация врача.</p>
+          </article>
+
+          <article class="bento-card bento-card--vaccine" id="vaccine">
+            <p class="bento-card__index">02</p>
+            <h3>Вакцинация</h3>
+            <p>Напоминание о плановом визите. Сроки и препараты здесь не расписываются: на настоящей странице их согласуют на приёме.</p>
+          </article>
+
+          <article class="bento-card bento-card--diag" id="diagnostics">
+            <p class="bento-card__index">03</p>
+            <h3>Диагностика</h3>
+            <p>Пример блока про анализы и обследования. Без обещания, что именно найдут и как быстро.</p>
+          </article>
+
+          <article class="bento-card bento-card--dental" id="dental">
+            <p class="bento-card__index">04</p>
+            <h3>Зубы и пасть</h3>
+            <p>Осмотр полости рта и разговор об уходе. Без перечня вмешательств, как в прейскуранте.</p>
+          </article>
+
+          <article class="bento-card bento-card--surgery" id="surgery">
+            <p class="bento-card__index">05</p>
+            <h3>Хирургия</h3>
+            <p>Плановые вмешательства обсуждают отдельно и заранее. Без описания операций и без обещания результата.</p>
+          </article>
+
+          <article class="bento-card bento-card--consult" id="care">
+            <p class="bento-card__index">06</p>
+            <h3>Консультация по уходу</h3>
+            <p>Питание, режим, бытовые вопросы. Общие слова для макета, не схема лечения.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about band--sage" id="about" aria-labelledby="about-title">
+      <div class="wrap about-layout">
+        <div class="about-copy">
+          <p class="eyebrow"><span>03</span> О клинике</p>
+          <h2 id="about-title">Спокойный тон, без громких слов</h2>
+          <p>Демо-клиника — вымышленное место. Если бы клиника была настоящей, здесь стоял бы короткий рассказ: как встречают у двери, почему сначала говорят с человеком и только потом зовут в кабинет.</p>
+          <p>Тон держим тёплым и простым. Длинных обещаний нет — только понятный ход визита.</p>
+          <p><span class="demo-pill">Демо-текст</span> Это не описание действующей организации.</p>
+        </div>
+        <div class="facts">
+          <p class="eyebrow"><span class="demo-pill">Пример</span></p>
+          <article class="fact">
+            <strong>Сначала разговор</strong>
+            <p>В макете человека встречают в холле, не у стола.</p>
+          </article>
+          <article class="fact">
+            <strong>Понятный ход</strong>
+            <p>До осмотра объясняют, что будет дальше.</p>
+          </article>
+          <article class="fact">
+            <strong>Одна тема за визит</strong>
+            <p>Пример сценария, а не статистика работы.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="doctors" id="doctors" aria-labelledby="doctors-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow"><span>04</span> Врачи</p>
+            <h2 id="doctors-title">Три профиля для примера</h2>
+          </div>
+          <p class="lede"><span class="demo-pill">Демо-данные</span> Имена придуманы для образца. Это не сотрудники реальной клиники и не фотографии людей.</p>
+        </header>
+        <ol class="doctor-list">
+          <li class="doctor">
+            <div class="monogram" aria-hidden="true">АО</div>
+            <span class="demo-pill">Демо-данные</span>
+            <h3>Анна Ольховая</h3>
+            <p class="role">Терапевт · пример роли</p>
+            <p>В примере её первый вопрос простой: как питомец ел утром и спал ночью.</p>
+          </li>
+          <li class="doctor">
+            <div class="monogram" aria-hidden="true">ИР</div>
+            <span class="demo-pill">Демо-данные</span>
+            <h3>Илья Речной</h3>
+            <p class="role">Хирург · пример роли</p>
+            <p>Так можно показать врача без портрета живого человека: монограмма, роль и спокойный тон.</p>
+          </li>
+          <li class="doctor">
+            <div class="monogram" aria-hidden="true">МЛ</div>
+            <span class="demo-pill">Демо-данные</span>
+            <h3>Мария Луговая</h3>
+            <p class="role">Кожа и шерсть · пример роли</p>
+            <p>Короткий абзац про осмотр шерсти. Это текст для макета, не консультация.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="reviews band--clay" id="reviews" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow"><span>05</span> Отзывы</p>
+            <h2 id="reviews-title">Короткие истории для образца</h2>
+          </div>
+          <p class="lede"><span class="demo-pill">Пример отзыва</span> Это не отзывы посетителей. Мы написали их сами, чтобы показать тон карточек.</p>
+        </header>
+        <div class="reviews-grid">
+          <figure class="review review--feature">
+            <span class="demo-pill">Пример отзыва · демо-данные</span>
+            <blockquote>
+              <p>Пришли с котом на обычный осмотр. В этом тексте нам спокойно объяснили порядок визита — и на этом история заканчивается.</p>
+            </blockquote>
+            <figcaption>Ольга Н. · вымышленный автор</figcaption>
+          </figure>
+          <figure class="review review--dark">
+            <span class="demo-pill">Пример отзыва · демо-данные</span>
+            <blockquote>
+              <p>Щенок в клинике впервые. Демо-история про то, как встречают у двери и не торопят.</p>
+            </blockquote>
+            <figcaption>Павел С. · вымышленный автор</figcaption>
+          </figure>
+          <figure class="review">
+            <span class="demo-pill">Пример отзыва · демо-данные</span>
+            <blockquote>
+              <p>Нужна была понятная справка в макете: коротко, без лишних обещаний и без оценки в звёздах.</p>
+            </blockquote>
+            <figcaption>Ирина Д. · вымышленный автор</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking" id="booking" aria-labelledby="booking-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow"><span>06</span> Как записаться</p>
+            <h2 id="booking-title">Три шага и форма-заглушка</h2>
+          </div>
+          <p class="lede">Так страница объясняет запись. Сама форма в образце ничего не отправляет и нигде не хранит.</p>
+        </header>
+
+        <div class="quiz" data-quiz>
+          <div class="quiz__head">
+            <span class="demo-pill">Демо-ориентир</span>
+            <p class="quiz__progress" data-quiz-progress>Шаг 1 из 3</p>
+          </div>
+          <h3 class="quiz__title">С чего начать — три коротких шага</h3>
+          <p class="quiz__note">Подсказка по макету. Не осмотр, не диагноз и не цена.</p>
+
+          <fieldset class="quiz__step" data-step="1" tabindex="-1">
+            <legend class="quiz__question">Кто будет на приёме?</legend>
+            <div class="choice-row">
+              <button class="choice" type="button" data-choice data-label="собаки">Собака</button>
+              <button class="choice" type="button" data-choice data-label="кошки">Кошка</button>
+              <button class="choice" type="button" data-choice data-label="другого питомца">Другой питомец</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="quiz__step" data-step="2" tabindex="-1" hidden>
+            <legend class="quiz__question">Какой повод ближе?</legend>
+            <div class="choice-row">
+              <button class="choice" type="button" data-choice data-label="плановый осмотр" data-service="Терапевтический приём" data-href="#therapy">Плановый осмотр</button>
+              <button class="choice" type="button" data-choice data-label="вакцинация" data-service="Вакцинация" data-href="#vaccine">Вакцинация</button>
+              <button class="choice" type="button" data-choice data-label="беспокоит самочувствие" data-service="Терапевтический приём" data-href="#therapy">Беспокоит самочувствие</button>
+              <button class="choice" type="button" data-choice data-label="вопрос по уходу" data-service="Консультация по уходу" data-href="#care">Вопрос по уходу</button>
+            </div>
+          </fieldset>
+
+          <div class="quiz__step quiz__result" data-step="3" tabindex="-1" hidden>
+            <p data-result-text></p>
+            <a class="text-link" data-result-link href="#services">К услугам</a>
+            <button class="text-button" type="button" data-quiz-restart>Пройти ещё раз</button>
+          </div>
+
+          <div class="quiz__nav">
+            <button class="text-button" type="button" data-quiz-back hidden>Назад</button>
+          </div>
+
+          <p class="quiz__template" data-result-template hidden>В этом демо для {pet} повод «{reason}» показывает услугу «{service}». Это подсказка образца, а не назначение процедуры и не стоимость.</p>
+          <p class="quiz__disclaimer">Ориентир только показывает, какую карточку услуги открыть в макете.</p>
+          <noscript>
+            <p class="quiz__disclaimer">Без скрипта шаги не переключаются. Услуги выше и форма рядом работают как обычная вёрстка.</p>
+          </noscript>
+        </div>
+
+        <div class="booking-layout">
+          <ol class="steps">
+            <li class="step">
+              <span class="step__num">1</span>
+              <div>
+                <h3>Выберите повод</h3>
+                <p>Ориентир выше или поля формы — оба варианта только для примера.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step__num">2</span>
+              <div>
+                <h3>Оставьте контакты</h3>
+                <p>Данные никуда не уходят: сервера записи здесь нет.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step__num">3</span>
+              <div>
+                <h3>Прочитайте заметку</h3>
+                <p>На живом сайте было бы подтверждение. Здесь — фраза, что это демо.</p>
+              </div>
+            </li>
+          </ol>
+
+          <form class="booking-form" data-booking-form action="#booking" method="post" aria-describedby="form-hint">
+            <span class="demo-pill">Демо-форма</span>
+            <h3>Запись на приём</h3>
+            <p class="form-kicker">Поля выглядят как настоящие. Кнопка не отправляет сообщение.</p>
+            <div class="form-grid">
+              <label class="field">
+                <span>Имя</span>
+                <input name="name" type="text" required autocomplete="name" placeholder="Как к вам обращаться">
+              </label>
+              <label class="field">
+                <span>Телефон</span>
+                <input name="phone" type="tel" inputmode="tel" required autocomplete="tel" placeholder="+7 (000) 000-00-00">
+              </label>
+              <label class="field">
+                <span>Кто питомец</span>
+                <select name="pet" required>
+                  <option value="">Выберите</option>
+                  <option>Собака</option>
+                  <option>Кошка</option>
+                  <option>Кролик</option>
+                  <option>Другой питомец</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Повод</span>
+                <select name="reason" required>
+                  <option value="">Выберите</option>
+                  <option>Плановый осмотр</option>
+                  <option>Вакцинация</option>
+                  <option>Беспокоит самочувствие</option>
+                  <option>Вопрос по уходу</option>
+                  <option>Другое</option>
+                </select>
+              </label>
+              <label class="field field--wide">
+                <span>Комментарий, если нужен</span>
+                <textarea name="comment" rows="4" placeholder="Например: плановый осмотр, кот"></textarea>
+              </label>
+            </div>
+            <button class="button" type="submit">Показать демо-ответ</button>
+            <div class="form-notice" data-form-notice tabindex="-1" hidden>
+              <strong>Это демо.</strong> Форма не отправлена: записи нет, и введённое нигде не сохранено.
+            </div>
+            <p class="form-fine" id="form-hint">Не вводите настоящие персональные данные. Это учебный макет, отправка выключена.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow"><span>07</span> Контакты</p>
+            <h2 id="contacts-title">Контакты-заглушки</h2>
+          </div>
+          <p class="lede">Адрес и телефон нарочно ненастоящие. Звонить и писать сюда не нужно.</p>
+        </header>
+        <div class="contacts-grid">
+          <div>
+            <p class="phone-fake">+7 (000) 000-00-00</p>
+            <p class="fine">Номер-заглушка. Это не телефон клиники.</p>
+            <div class="contact-block">
+              <strong>Демо-адрес</strong>
+              <p class="fine">Улица и город нарочно не указаны.</p>
+            </div>
+            <div class="contact-block">
+              <strong>hello@demo-clinic.example</strong>
+              <p class="fine">Почтовый ящик вымышленный.</p>
+            </div>
+          </div>
+          <div class="hours">
+            <span class="demo-pill">Пример графика</span>
+            <dl>
+              <div class="hours-row">
+                <dt>Пн–пт</dt>
+                <dd>10:00–20:00</dd>
+              </div>
+              <div class="hours-row">
+                <dt>Сб</dt>
+                <dd>10:00–18:00</dd>
+              </div>
+              <div class="hours-row">
+                <dt>Вс</dt>
+                <dd>11:00–16:00</dd>
+              </div>
+            </dl>
+            <p class="fine">Пример режима для вёрстки, не часы работы.</p>
+          </div>
+          <div>
+            <div class="map-stub" aria-hidden="true">
+              <svg viewBox="0 0 280 220" focusable="false">
+                <rect width="280" height="220" fill="#3A2E28"/>
+                <rect x="28" y="36" width="70" height="48" rx="8" fill="#5F7359" opacity="0.85"/>
+                <rect x="168" y="28" width="78" height="58" rx="8" fill="#E8C4B0"/>
+                <rect x="40" y="128" width="86" height="52" rx="8" fill="#C4B3A2"/>
+                <rect x="176" y="124" width="64" height="46" rx="8" fill="#3E5240"/>
+                <path d="M18 108 H262 M132 16 V204" stroke="#F6EFE6" stroke-width="8" stroke-linecap="round" opacity="0.35"/>
+                <circle cx="132" cy="108" r="11" fill="#A34732"/>
+                <circle cx="132" cy="108" r="4" fill="#FFF8F3"/>
+              </svg>
+              <span class="map-stub__label">Демо-схема</span>
+            </div>
+            <p class="fine map-note">Схема не привязана к реальному месту.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Демо-клиника</p>
+          <p class="footer-disclaimer">Это демонстрационный образец сайта для ниши ветклиник. Не является сайтом реальной организации, не оказывает ветеринарных услуг и не принимает записи.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Навигация в подвале">
+          <a href="#services">Услуги</a>
+          <a href="#about">О клинике</a>
+          <a href="#doctors">Врачи</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#booking">Запись</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+      </div>
+      <p class="footer-meta">Образец для ревью · шрифты Onest и Golos Text · все сведения на странице вымышлены</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
